@@ -29,15 +29,13 @@
 
 ## 📄 Supported Actions
 
-Skip opening a browser, uploading files, and renaming downloads. <br>**Select files** in File Explorer, **right-click** (**Show more options** or `Shift + F10` on Windows 11), and **pick an action** - results save right next to the originals and never overwrite existing files.
+Select files in File Explorer, right-click (**Show more options** or `Shift + F10` on Windows 11), and choose an action below. Results save beside the originals and never overwrite existing files.
 
-| File Types | Context Menu Entry | Output Naming | Behavior |
-| :--- | :--- | :--- | :--- |
-| `.pdf` | **iLovePDF → Compress PDF** | `name_compressed.pdf` | Configurable level (`low`, `recommended`, `extreme`). Skips saving if output isn't smaller. |
-| `.pdf` (2+ files) | **iLovePDF → Merge PDFs** | `first_merged.pdf` | Sorted in Explorer natural order (`file2.pdf` before `file10.pdf`). |
-| `.doc` `.docx` `.ppt` `.pptx` | **iLovePDF: Convert to PDF** | `name.pdf` | Converts each document to its own PDF. |
-| `.jpg` `.jpeg` | **iLovePDF → Convert to PDF** | `name.pdf` | Creates one fit-to-page PDF per image. |
-| `.jpg` `.jpeg` (2+ files) | **iLovePDF → Combine into one PDF** | `first_combined.pdf` | Combines selected images in natural order into one PDF. |
+- **Compress PDF** — For a `.pdf` file. Saves the result as `name_compressed.pdf` using `low`, `recommended`, or `extreme` compression. The file is not saved if it would not be smaller.
+- **Merge PDFs** — For two or more `.pdf` files. Saves them as `first_merged.pdf`, ordered naturally as shown in File Explorer (`file2.pdf` before `file10.pdf`).
+- **Convert to PDF** — For `.doc`, `.docx`, `.ppt`, or `.pptx` documents. Saves each document as its own `name.pdf` file.
+- **Convert to PDF** — For `.jpg` or `.jpeg` images. Creates one fit-to-page `name.pdf` file per image.
+- **Combine into one PDF** — For two or more `.jpg` or `.jpeg` images. Saves them as `first_combined.pdf`, ordered naturally as shown in File Explorer.
 
 ---
 <p align="center">
