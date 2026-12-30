@@ -27,11 +27,6 @@
     </a>
   </p>
 
-<p align="center">
-  <img src="assets/explorer-context-menu.jpg" alt="Windows File Explorer right-click menu showing iLovePDF Compress PDF and Merge PDFs" width="760">
-</p>
-
-
 ## 📄 Supported Actions
 
 Skip opening a browser, uploading files, and renaming downloads. <br>**Select files** in File Explorer, **right-click** (**Show more options** or `Shift + F10` on Windows 11), and **pick an action** - results save right next to the originals and never overwrite existing files.
@@ -44,10 +39,10 @@ Skip opening a browser, uploading files, and renaming downloads. <br>**Select fi
 | `.jpg` `.jpeg` | **iLovePDF → Convert to PDF** | `name.pdf` | Creates one fit-to-page PDF per image. |
 | `.jpg` `.jpeg` (2+ files) | **iLovePDF → Combine into one PDF** | `first_combined.pdf` | Combines selected images in natural order into one PDF. |
 
-> [!NOTE]
-> **PDF to Word** is not offered because iLoveAPI has no PDF-to-Word tool.
-
 ---
+<p align="center">
+  <img src="assets/explorer-context-menu.jpg" alt="Windows File Explorer right-click menu showing iLovePDF Compress PDF and Merge PDFs" width="760">
+</p>
 
 ## ✨ Key Features
 
@@ -67,11 +62,11 @@ Skip opening a browser, uploading files, and renaming downloads. <br>**Select fi
   <tr>
     <td align="center">
       <img src="assets/settings-ui.jpg" alt="iLovePDF Tools Settings tab" width="420"><br>
-      <sub><b>Settings</b> — API key management &amp; processing options</sub>
+      <sub><b>Settings</b> - API key management &amp; processing options</sub>
     </td>
     <td align="center">
       <img src="assets/activity-log-ui.jpg" alt="iLovePDF Tools Activity log tab" width="420"><br>
-      <sub><b>Activity Log</b> — KPI metrics, job history &amp; diagnostics</sub>
+      <sub><b>Activity Log</b> - KPI metrics, job history &amp; diagnostics</sub>
     </td>
   </tr>
 </table>
